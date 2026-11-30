@@ -1,0 +1,502 @@
+{
+  "APP-1040": {
+    "application_id": "APP-1040",
+    "sin": "024-125-859",
+    "bureau_score": 776,
+    "trades_open": 1,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 4700,
+    "inquiries_6m": 1,
+    "file_age_months": 125
+  },
+  "APP-1041": {
+    "application_id": "APP-1041",
+    "sin": "087-127-674",
+    "bureau_score": 789,
+    "trades_open": 10,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 300,
+    "inquiries_6m": 6,
+    "file_age_months": 87
+  },
+  "APP-1042": {
+    "application_id": "APP-1042",
+    "sin": "064-448-384",
+    "bureau_score": 609,
+    "trades_open": 6,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 30900,
+    "inquiries_6m": 2,
+    "file_age_months": 28
+  },
+  "APP-1043": {
+    "application_id": "APP-1043",
+    "sin": "068-649-227",
+    "bureau_score": 658,
+    "trades_open": 12,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 2300,
+    "inquiries_6m": 5,
+    "file_age_months": 122
+  },
+  "APP-1044": {
+    "application_id": "APP-1044",
+    "sin": "047-181-975",
+    "bureau_score": 749,
+    "trades_open": 6,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 34300,
+    "inquiries_6m": 2,
+    "file_age_months": 42
+  },
+  "APP-1045": {
+    "application_id": "APP-1045",
+    "sin": "091-275-646",
+    "bureau_score": 726,
+    "trades_open": 1,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 1600,
+    "inquiries_6m": 6,
+    "file_age_months": 167
+  },
+  "APP-1046": {
+    "application_id": "APP-1046",
+    "sin": "044-167-316",
+    "bureau_score": 695,
+    "trades_open": 3,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 38100,
+    "inquiries_6m": 4,
+    "file_age_months": 281
+  },
+  "APP-1047": {
+    "application_id": "APP-1047",
+    "sin": "084-538-697",
+    "bureau_score": 584,
+    "trades_open": 2,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 32100,
+    "inquiries_6m": 1,
+    "file_age_months": 222
+  },
+  "APP-1048": {
+    "application_id": "APP-1048",
+    "sin": "018-494-490",
+    "bureau_score": 734,
+    "trades_open": 2,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 22200,
+    "inquiries_6m": 1,
+    "file_age_months": 238
+  },
+  "APP-1049": {
+    "application_id": "APP-1049",
+    "sin": "043-612-880",
+    "bureau_score": 638,
+    "trades_open": 6,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 27600,
+    "inquiries_6m": 6,
+    "file_age_months": 277
+  },
+  "APP-1050": {
+    "application_id": "APP-1050",
+    "sin": "010-713-431",
+    "bureau_score": 683,
+    "trades_open": 10,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 4300,
+    "inquiries_6m": 5,
+    "file_age_months": 254
+  },
+  "APP-1051": {
+    "application_id": "APP-1051",
+    "sin": "018-878-645",
+    "bureau_score": 776,
+    "trades_open": 4,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 38600,
+    "inquiries_6m": 5,
+    "file_age_months": 108
+  },
+  "APP-1052": {
+    "application_id": "APP-1052",
+    "sin": "049-508-787",
+    "bureau_score": 592,
+    "trades_open": 6,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 30100,
+    "inquiries_6m": 4,
+    "file_age_months": 123
+  },
+  "APP-1053": {
+    "application_id": "APP-1053",
+    "sin": "038-107-172",
+    "bureau_score": 702,
+    "trades_open": 11,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 10900,
+    "inquiries_6m": 4,
+    "file_age_months": 73
+  },
+  "APP-1054": {
+    "application_id": "APP-1054",
+    "sin": "083-690-584",
+    "bureau_score": 780,
+    "trades_open": 6,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 21000,
+    "inquiries_6m": 3,
+    "file_age_months": 33
+  },
+  "APP-1055": {
+    "application_id": "APP-1055",
+    "sin": "093-761-200",
+    "bureau_score": 657,
+    "trades_open": 9,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 7100,
+    "inquiries_6m": 3,
+    "file_age_months": 99
+  },
+  "APP-1056": {
+    "application_id": "APP-1056",
+    "sin": "069-355-995",
+    "bureau_score": 607,
+    "trades_open": 4,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 20800,
+    "inquiries_6m": 3,
+    "file_age_months": 252
+  },
+  "APP-1057": {
+    "application_id": "APP-1057",
+    "sin": "061-160-268",
+    "bureau_score": 809,
+    "trades_open": 3,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 15100,
+    "inquiries_6m": 1,
+    "file_age_months": 35
+  },
+  "APP-1058": {
+    "application_id": "APP-1058",
+    "sin": "079-162-865",
+    "bureau_score": 589,
+    "trades_open": 9,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 9500,
+    "inquiries_6m": 0,
+    "file_age_months": 40
+  },
+  "APP-1059": {
+    "application_id": "APP-1059",
+    "sin": "040-513-222",
+    "bureau_score": 721,
+    "trades_open": 5,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 34200,
+    "inquiries_6m": 5,
+    "file_age_months": 166
+  },
+  "APP-1060": {
+    "application_id": "APP-1060",
+    "sin": "043-505-234",
+    "bureau_score": 597,
+    "trades_open": 9,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 25900,
+    "inquiries_6m": 2,
+    "file_age_months": 73
+  },
+  "APP-1061": {
+    "application_id": "APP-1061",
+    "sin": "018-350-478",
+    "bureau_score": 713,
+    "trades_open": 11,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 6800,
+    "inquiries_6m": 2,
+    "file_age_months": 65
+  },
+  "APP-1062": {
+    "application_id": "APP-1062",
+    "sin": "023-860-666",
+    "bureau_score": 695,
+    "trades_open": 9,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 12800,
+    "inquiries_6m": 6,
+    "file_age_months": 32
+  },
+  "APP-1063": {
+    "application_id": "APP-1063",
+    "sin": "091-533-949",
+    "bureau_score": 786,
+    "trades_open": 9,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 28700,
+    "inquiries_6m": 0,
+    "file_age_months": 63
+  },
+  "APP-1064": {
+    "application_id": "APP-1064",
+    "sin": "098-252-658",
+    "bureau_score": 581,
+    "trades_open": 5,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 2000,
+    "inquiries_6m": 2,
+    "file_age_months": 113
+  },
+  "APP-1065": {
+    "application_id": "APP-1065",
+    "sin": "041-782-205",
+    "bureau_score": 650,
+    "trades_open": 7,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 9100,
+    "inquiries_6m": 5,
+    "file_age_months": 176
+  },
+  "APP-1066": {
+    "application_id": "APP-1066",
+    "sin": "062-921-785",
+    "bureau_score": 800,
+    "trades_open": 4,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 23500,
+    "inquiries_6m": 2,
+    "file_age_months": 162
+  },
+  "APP-1067": {
+    "application_id": "APP-1067",
+    "sin": "039-328-124",
+    "bureau_score": 820,
+    "trades_open": 7,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 16900,
+    "inquiries_6m": 0,
+    "file_age_months": 65
+  },
+  "APP-1068": {
+    "application_id": "APP-1068",
+    "sin": "043-282-694",
+    "bureau_score": 783,
+    "trades_open": 10,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 5900,
+    "inquiries_6m": 3,
+    "file_age_months": 103
+  },
+  "APP-1069": {
+    "application_id": "APP-1069",
+    "sin": "015-825-546",
+    "bureau_score": 780,
+    "trades_open": 2,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 31900,
+    "inquiries_6m": 2,
+    "file_age_months": 69
+  },
+  "APP-1070": {
+    "application_id": "APP-1070",
+    "sin": "048-619-416",
+    "bureau_score": 658,
+    "trades_open": 7,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 34600,
+    "inquiries_6m": 5,
+    "file_age_months": 95
+  },
+  "APP-1071": {
+    "application_id": "APP-1071",
+    "sin": "082-408-515",
+    "bureau_score": 798,
+    "trades_open": 8,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 34500,
+    "inquiries_6m": 1,
+    "file_age_months": 267
+  },
+  "APP-1072": {
+    "application_id": "APP-1072",
+    "sin": "031-774-186",
+    "bureau_score": 680,
+    "trades_open": 11,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 11500,
+    "inquiries_6m": 6,
+    "file_age_months": 107
+  },
+  "APP-1073": {
+    "application_id": "APP-1073",
+    "sin": "013-147-350",
+    "bureau_score": 756,
+    "trades_open": 8,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 12400,
+    "inquiries_6m": 1,
+    "file_age_months": 8
+  },
+  "APP-1074": {
+    "application_id": "APP-1074",
+    "sin": "023-897-535",
+    "bureau_score": 687,
+    "trades_open": 2,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 6800,
+    "inquiries_6m": 6,
+    "file_age_months": 243
+  },
+  "APP-1075": {
+    "application_id": "APP-1075",
+    "sin": "077-672-709",
+    "bureau_score": 641,
+    "trades_open": 12,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 23000,
+    "inquiries_6m": 2,
+    "file_age_months": 132
+  },
+  "APP-1076": {
+    "application_id": "APP-1076",
+    "sin": "091-383-884",
+    "bureau_score": 680,
+    "trades_open": 5,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 16300,
+    "inquiries_6m": 4,
+    "file_age_months": 47
+  },
+  "APP-1077": {
+    "application_id": "APP-1077",
+    "sin": "029-336-492",
+    "bureau_score": 798,
+    "trades_open": 7,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 10500,
+    "inquiries_6m": 6,
+    "file_age_months": 221
+  },
+  "APP-1078": {
+    "application_id": "APP-1078",
+    "sin": "084-812-120",
+    "bureau_score": 672,
+    "trades_open": 8,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 13900,
+    "inquiries_6m": 3,
+    "file_age_months": 254
+  },
+  "APP-1079": {
+    "application_id": "APP-1079",
+    "sin": "059-444-784",
+    "bureau_score": 761,
+    "trades_open": 10,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 33900,
+    "inquiries_6m": 0,
+    "file_age_months": 48
+  },
+  "APP-1080": {
+    "application_id": "APP-1080",
+    "sin": "064-238-987",
+    "bureau_score": 792,
+    "trades_open": 6,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 38900,
+    "inquiries_6m": 3,
+    "file_age_months": 148
+  },
+  "APP-1081": {
+    "application_id": "APP-1081",
+    "sin": "063-358-954",
+    "bureau_score": 595,
+    "trades_open": 11,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 38600,
+    "inquiries_6m": 0,
+    "file_age_months": 132
+  },
+  "APP-1082": {
+    "application_id": "APP-1082",
+    "sin": "012-736-256",
+    "bureau_score": 798,
+    "trades_open": 12,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 39200,
+    "inquiries_6m": 2,
+    "file_age_months": 91
+  },
+  "APP-1083": {
+    "application_id": "APP-1083",
+    "sin": "087-865-835",
+    "bureau_score": 752,
+    "trades_open": 7,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 3800,
+    "inquiries_6m": 4,
+    "file_age_months": 130
+  },
+  "APP-1084": {
+    "application_id": "APP-1084",
+    "sin": "099-891-408",
+    "bureau_score": 749,
+    "trades_open": 2,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 33100,
+    "inquiries_6m": 2,
+    "file_age_months": 12
+  },
+  "APP-1085": {
+    "application_id": "APP-1085",
+    "sin": "063-942-601",
+    "bureau_score": 650,
+    "trades_open": 12,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 33300,
+    "inquiries_6m": 2,
+    "file_age_months": 281
+  },
+  "APP-1086": {
+    "application_id": "APP-1086",
+    "sin": "071-576-546",
+    "bureau_score": 684,
+    "trades_open": 8,
+    "worst_delinquency_24m": "60 days",
+    "total_revolving_balance": 31200,
+    "inquiries_6m": 5,
+    "file_age_months": 200
+  },
+  "APP-1087": {
+    "application_id": "APP-1087",
+    "sin": "013-606-971",
+    "bureau_score": 703,
+    "trades_open": 10,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 28400,
+    "inquiries_6m": 0,
+    "file_age_months": 270
+  },
+  "APP-1088": {
+    "application_id": "APP-1088",
+    "sin": "020-347-837",
+    "bureau_score": 568,
+    "trades_open": 2,
+    "worst_delinquency_24m": "None",
+    "total_revolving_balance": 11300,
+    "inquiries_6m": 3,
+    "file_age_months": 130
+  },
+  "APP-1089": {
+    "application_id": "APP-1089",
+    "sin": "094-695-477",
+    "bureau_score": 740,
+    "trades_open": 12,
+    "worst_delinquency_24m": "30 days",
+    "total_revolving_balance": 13800,
+    "inquiries_6m": 2,
+    "file_age_months": 134
+  }
+}
