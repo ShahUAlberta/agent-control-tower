@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.db
+audit_log.csv
+data/outbox/
+data/memos/
+data/decisions/
+.pytest_cache/
