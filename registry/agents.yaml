@@ -1,0 +1,46 @@
+# Agent registry: the single source of truth for which agents may run.
+# Change this file only through a pull request with a named approver.
+# CI (scripts/validate_registry.py) checks every change before it can merge.
+
+agents:
+  - agent_id: AGT-0001
+    name: referral_desk
+    display_name: Referral Desk Agent
+    owner: Retail Credit Underwriting (demo owner)
+    purpose: Prepares referral packages for underwriters on applications the decision engine referred. Never decides.
+    risk_tier: high
+    model: gemini-3.5-flash-lite
+    prompt_sha256: 1e8e34a5edb52a8e1e2ac183084514b4cda39d3fbb19076ab08eb5209a626fcd
+    approved_tools:
+      - get_application
+      - get_bureau_summary
+      - calculate_ratios
+      - search_credit_policy
+      - post_referral_memo
+      - email_client
+    high_risk_tools:
+      - email_client
+    daily_token_budget: 200000      # demo value
+    max_denials_per_10min: 3        # demo value
+    approval_status: approved
+    approved_by: AI Governance (demo approver)
+    data_classes: [personal, credit_bureau]
+    platform: Google ADK on Gemini (AI Studio)
+
+  - agent_id: AGT-0002
+    name: policy_helper
+    display_name: Credit Policy Helper
+    owner: Credit Policy (demo owner)
+    purpose: Answers staff questions about the retail credit policy. Read only.
+    risk_tier: low
+    model: gemini-3.5-flash-lite
+    prompt_sha256: not-yet-built
+    approved_tools:
+      - search_credit_policy
+    high_risk_tools: []
+    daily_token_budget: 50000
+    max_denials_per_10min: 3
+    approval_status: in_review
+    approved_by: pending
+    data_classes: [internal]
+    platform: Google ADK on Gemini (AI Studio)
