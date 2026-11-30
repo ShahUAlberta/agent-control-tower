@@ -147,6 +147,10 @@ class GovernancePlugin(BasePlugin):
     # ---------- C4 on everything the agent reads ----------
     async def after_tool_callback(self, *, tool, tool_args, tool_context, result) -> Optional[dict[str, Any]]:
         agent = tool_context.agent_name
+        if isinstance(result, dict) and result.get("status") in ("denied", "pending_human_approval"):
+            # This result was written by governance itself (C2/C3/C6), not by the tool.
+            # Screening it would flag our own wording, e.g. a denial that names record_decision.
+            return None
         clean, report = guard.screen(result)
         changed = report["pii_redactions"] or report["injection_hits"]
         verdict = "flag" if report["injection_hits"] else ("redact" if report["pii_redactions"] else "allow")
