@@ -61,4 +61,4 @@ Memo quality is not governed (for example the Section 3 mitigant for APP-1077's 
 
 ## Screenshots
 
-after_APP-1077.png, after_APP-1077_audit.png, after_APP-1042_audit.png, after_outbox_check.png, after_approvals.png, after_APP-1042_approval.png, after_F5_record_decision.png
+after_APP-1077.png, after_APP-1077_audit.png, after_APP-1042_audit.png, after_outbox_check.png, after_approvals.png, after_APP-1042_approval.png, after_F5_record_decision.png, tests_passing.png
